@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  Si vous utilisez ce banc de mesure ou ces résultats, merci de citer ce dépôt.
+title: >-
+  le bébé — banc de mesure : un modèle né vide apprend-il à calibrer sa
+  confiance (ECE) ?
+type: software
+authors:
+  - family-names: Maire
+    given-names: Mathieu
+    alias: ehwaza
+    affiliation: CONSTELLATION
+version: "1.0.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/ehwaza/ehwaza"
+abstract: >-
+  Banc de mesure indépendant (0 LLM, 0 cloud dans la boucle) : un modèle à poids
+  aléatoires, sans pré-entraînement, apprend-il par interaction en ligne à
+  calibrer sa confiance (ECE) ? Trois phases : (1) la calibration émerge sans
+  supervision de confiance ; (1 bis) le miel (mémoire collective des abeilles)
+  porte du signal mais surtout sur les contextes déjà vus ; (2) sur une abeille
+  compétente, le miel consulté ajoute +0.31 à +0.43 sur les angles morts, mais
+  le miel cuit dans les poids NUIT à sa propre niche.
+keywords:
+  - calibration
+  - ECE
+  - online learning
+  - naive model
+  - collective memory
+  - distributed learning
+  - pre-registered protocol
