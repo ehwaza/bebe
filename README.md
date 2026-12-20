@@ -159,6 +159,12 @@ python fusion.py sorties_frag/a sorties_frag/b --heldout heldout.npz --out sorti
   de (A) partiellement gonflée par le déficit de pas sur n1/n2 (le signe tient).
 - Phase 3 (bigramme du miel, autres candidats) : **hors scope, non testée**.
 
+## Licence
+
+- **Code** (`.py`, `.ipynb`) : **MIT** — voir `LICENSE`.
+- **Protocoles, rapports et données** (`*.md`, `*.npz`, `resultats/`) : **CC BY 4.0** —
+  réutilisation libre, attribution obligatoire.
+
 ## Note d'usage (runners)
 
 Les runners GitHub Actions de ce dépôt servent de **benchmarks du projet bébé** :
