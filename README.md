@@ -102,6 +102,10 @@ levier s'est bien déclenché : le négatif n'est pas mécanique.
 - `PROTOCOLE_PHASE2.md` — protocole Phase 2 **pré-enregistré** (scellé avant tout run).
 - `RAPPORT_TEST_DE_VIE.md` (+ `.pdf`) — rapport du test de vie (v2, erratum inclus).
 - `RAPPORT_PHASE2.md` — rapport Phase 2 (compute-matched + step-matched).
+- `VERDICT.md` — **synthèse en une page** : ce qui est mesuré, solide, ouvert.
+- `GLOSSAIRE.md` — le langage de la ruche (ECE, miel, essence/transfert, step-matched…).
+- `CITATION.cff` — comment citer ce dépôt.
+- `requirements.txt` — numpy, torch, matplotlib, markdown.
 - `resultats/` — runs bruts : `p2_pilote`, `p2_plein` (compute), `p2_step` ; chaque run porte son `etat/`, `resultats.json`, `run.log`.
 - `rapport.html`, `colab_entrainement.ipynb`, `runs_*.json`, `_*.py` — figures, agrégats et scripts d'analyse.
 
