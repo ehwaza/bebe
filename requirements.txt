@@ -1,0 +1,6 @@
+# le bebe -- banc de mesure ECE
+# Instrument independant : 0 LLM, 0 cloud dans la boucle.
+numpy>=1.24
+torch>=2.1
+matplotlib>=3.7
+markdown>=3.5
